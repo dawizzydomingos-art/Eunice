@@ -1,0 +1,53 @@
+body{
+    font-family: Arial, sans-serif;
+    background: white;
+    margin:0;
+    padding:40px;
+}
+h3{
+    background:#333;
+    padding: 20px;
+    text-align: center;
+    color:white;
+}
+h2{
+    background:#333 ;
+    padding: 10px;
+    color:  #4CAF50;
+}
+
+.container{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.cartao{
+    background:white;
+    width:220px;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+.cartao:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.icone{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+h2{
+    margin:10px 0;
+}
+
+p{
+    font-size:14px;
+    color:#444;
+}

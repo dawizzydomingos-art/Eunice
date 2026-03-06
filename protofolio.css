@@ -1,0 +1,99 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+}
+
+
+nav{
+    background:#333;
+    padding:15px;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+.menu li{
+    margin:0 20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+
+.perfil{
+    text-align:center;
+    padding:40px;
+}
+
+.foto{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+
+
+.botoes{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    
+}
+.btn{
+     width: 200px;       
+    height: 60px;      
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.card{
+    background:white;
+    margin:40px;
+    padding:20px;
+    border-radius:8px;
+}
+
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+
+.redes{
+    margin:20px 0;
+}
+
+.redes a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:50px;
+    height:50px;
+    margin:10px;
+    border-radius:50%;
+    background:#444;
+    color:white;
+    font-size:22px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.redes a:hover{
+    background:#4CAF50;
+    transform:scale(1.2);
+}
